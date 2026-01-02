@@ -1,0 +1,40 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.slnx
+Debug/
+Release/
+x64/
+x86/
+bin/
+obj/
+*.db
+*.opendb
+*.ipch
+
+# Compiled files
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Private notes (local only - DO NOT COMMIT)
+PRIVATE_NOTES.md
+
+# Document folder (local only - DO NOT COMMIT)
+z_Document/
+
+# Temporary files
+*.tmp
+*.swp
+*~
